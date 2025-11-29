@@ -1,0 +1,24 @@
+#BlueJ class context
+comment0.target=ImageViewer
+comment1.params=
+comment1.target=void\ setmaxdimension()
+comment1.text=\n\ Set\ a\ static\ dimension\ size\ to\ that\ of\ the\ largest\ width\ and\ height\ of\ any\ image.\n
+comment2.params=
+comment2.target=ImageViewer()
+comment2.text=\n\ Create\ an\ ImageViewer\ and\ display\ its\ GUI\ on\ screen.\n
+comment3.params=
+comment3.target=int\ averageImageWidth()
+comment3.text=\n\ Returns\ a\ value\ of\ the\ average\ image\ width\ in\ int.\n
+comment4.params=
+comment4.target=void\ nextImage()
+comment4.text=\n\ Goes\ to\ the\ next\ image,\ and\ returns\ to\ image\ 0\ from\ last\ image\ using\ an\ if\ statement,\ also\ displays\ height\ and\ width\n\ of\ every\ image.\n
+comment5.params=
+comment5.target=void\ previousImage()
+comment5.text=\nGoes\ to\ the\ previous\ image,\ and\ returns\ to\ last\ image\ from\ image\ 0e\ using\ an\ if\ statement,\ also\ displays\ height\ and\ \nwidth\ of\ every\ image.\n
+comment6.params=
+comment6.target=void\ fishEye()
+comment6.text=\n\ Uses\ fishEye()\ method\ from\ Image\ to\ create\ a\ fish\ eye\ distortion\ to\ the\ image\ displayed.\n
+comment7.params=
+comment7.target=int\ getNumberOfImagesViewed()
+comment7.text=\n\ returns\ the\ no\ of\ views\ total\ including\ the\ image\ displayed\ when\ initialising\n
+numComments=8
